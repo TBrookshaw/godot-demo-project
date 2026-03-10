@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://frsh6267shhd" path="res://fighter_mob.tscn" id="3_b5fhv"]
 [ext_resource type="Texture2D" uid="uid://cfummaqonpjd7" path="res://Textures/Ships/basicShip4.png" id="4_30ftg"]
 [ext_resource type="Script" uid="uid://mvp4mu3hud4j" path="res://Script/Player.gd" id="4_nmjuy"]
-[ext_resource type="PackedScene" uid="uid://dmqftuby4u8ub" path="res://nebula_background.tscn" id="5_ulv8f"]
+[ext_resource type="PackedScene" uid="uid://bemiwb54atw3o" path="res://purple_nebula.tscn" id="5_ulv8f"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_1vxpe"]
 radius = 147.0
@@ -38,4 +38,4 @@ shape = SubResource("CircleShape2D_1vxpe")
 
 [node name="FighterMob" parent="." unique_id=1461449881 instance=ExtResource("3_b5fhv")]
 
-[node name="NebulaBackground" parent="." unique_id=1948951891 instance=ExtResource("5_ulv8f")]
+[node name="PurpleNebula" parent="." unique_id=46339568 instance=ExtResource("5_ulv8f")]
