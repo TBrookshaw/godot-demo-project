@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bemiwb54atw3o"]
+
+[ext_resource type="Texture2D" uid="uid://tclxwmnhqapm" path="res://Textures/Background/Purple Nebula/back.png" id="1_8t737"]
+[ext_resource type="Texture2D" uid="uid://bvoevnwkos82e" path="res://Textures/Background/Purple Nebula/planets.png" id="2_47k41"]
+[ext_resource type="Texture2D" uid="uid://bvtcmnuuyq6uj" path="res://Textures/Background/Purple Nebula/Planets/planet-1.png" id="3_xk2td"]
+[ext_resource type="Texture2D" uid="uid://bq7s8imjxv1dp" path="res://Textures/Background/Purple Nebula/Planets/planet-2.png" id="4_67ta3"]
+
+[node name="PurpleNebula" type="Node2D" unique_id=46339568]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1398723904]
+
+[node name="BackgroundLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=879779433]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(270, 160)
+
+[node name="Background" type="Sprite2D" parent="ParallaxBackground/BackgroundLayer" unique_id=308201850]
+texture_filter = 1
+texture = ExtResource("1_8t737")
+centered = false
+
+[node name="PlanetsLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1301271071]
+texture_filter = 1
+motion_scale = Vector2(0.4, 0.4)
+motion_mirroring = Vector2(270, 160)
+
+[node name="Planets" type="Sprite2D" parent="ParallaxBackground/PlanetsLayer" unique_id=823962434]
+texture = ExtResource("2_47k41")
+centered = false
+
+[node name="BluePlanetLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=2074990701]
+texture_filter = 1
+motion_scale = Vector2(0.8, 0.8)
+motion_mirroring = Vector2(270, 160)
+
+[node name="BluePlanet" type="Sprite2D" parent="ParallaxBackground/BluePlanetLayer" unique_id=1563587724]
+texture = ExtResource("3_xk2td")
+centered = false
+
+[node name="PinkPlanetLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=896079164]
+texture_filter = 1
+motion_mirroring = Vector2(270, 160)
+
+[node name="PinkPlanet" type="Sprite2D" parent="ParallaxBackground/PinkPlanetLayer" unique_id=2090556592]
+texture = ExtResource("4_67ta3")
+centered = false

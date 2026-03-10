@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://frsh6267shhd"]
+
+[ext_resource type="Script" uid="uid://bbpvaf0115bfo" path="res://Script/fighter_mob.gd" id="1_51bbw"]
+[ext_resource type="Texture2D" uid="uid://8q85dgfuh5p3" path="res://Textures/Ships/FighterMob.png" id="2_l6se4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kwdsu"]
+size = Vector2(8, 8)
+
+[node name="FighterMob" type="CharacterBody2D" unique_id=1461449881]
+script = ExtResource("1_51bbw")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=871927929]
+scale = Vector2(0.25, 0.355)
+texture = ExtResource("2_l6se4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=35921950]
+shape = SubResource("RectangleShape2D_kwdsu")

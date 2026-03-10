@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://7om8j56ynlb5"]
+
+[ext_resource type="Texture2D" uid="uid://tyj3x07g2qbd" path="res://Textures/Background/Planets/back.png" id="1_f7ode"]
+[ext_resource type="Texture2D" uid="uid://b4opvmm5aq1yd" path="res://Textures/Background/Planets/stars.png" id="2_otk2s"]
+[ext_resource type="Texture2D" uid="uid://cw5f6f132hqn1" path="res://Textures/Background/Planets/big-planet.png" id="3_ovwur"]
+[ext_resource type="Texture2D" uid="uid://c4t55inxmylrv" path="res://Textures/Background/Planets/planet.png" id="4_llaub"]
+
+[node name="PlanetsBackground" type="Node2D" unique_id=601325760]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=569906816]
+
+[node name="BackgroundLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=984004112]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(270, 160)
+
+[node name="Background" type="Sprite2D" parent="ParallaxBackground/BackgroundLayer" unique_id=1747417547]
+texture_filter = 1
+texture = ExtResource("1_f7ode")
+centered = false
+
+[node name="StarLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=515291421]
+texture_filter = 1
+motion_scale = Vector2(0.4, 0.4)
+motion_mirroring = Vector2(270, 160)
+
+[node name="Nebula" type="Sprite2D" parent="ParallaxBackground/StarLayer" unique_id=332613638]
+texture = ExtResource("2_otk2s")
+centered = false
+
+[node name="BigPlanetLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=275537959]
+texture_filter = 1
+motion_scale = Vector2(0.8, 0.8)
+motion_mirroring = Vector2(270, 160)
+
+[node name="LargeDebris" type="Sprite2D" parent="ParallaxBackground/BigPlanetLayer" unique_id=1188126942]
+texture = ExtResource("3_ovwur")
+centered = false
+
+[node name="PlanetLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1496915958]
+texture_filter = 1
+motion_mirroring = Vector2(270, 160)
+
+[node name="LargeDebris" type="Sprite2D" parent="ParallaxBackground/PlanetLayer" unique_id=263934604]
+texture = ExtResource("4_llaub")
+centered = false

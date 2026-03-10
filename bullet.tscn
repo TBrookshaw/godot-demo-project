@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c2ghwfyap3enj"]
+
+[ext_resource type="Script" uid="uid://b3ahdowtnchrw" path="res://Script/pea_shooter.gd" id="1_v8qja"]
+[ext_resource type="Texture2D" uid="uid://78ol0tetaxdi" path="res://Textures/Effects/EnergyBall4.png" id="2_t4vbm"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2b2rl"]
+radius = 9.0
+
+[node name="Bullet" type="Area2D" unique_id=2040676706]
+collision_layer = 0
+collision_mask = 3
+script = ExtResource("1_v8qja")
+metadata/_edit_group_ = true
+
+[node name="Projectile" type="Sprite2D" parent="." unique_id=1265585636]
+texture = ExtResource("2_t4vbm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=60261670]
+shape = SubResource("CircleShape2D_2b2rl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

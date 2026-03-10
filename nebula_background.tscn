@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dmqftuby4u8ub"]
+
+[ext_resource type="Texture2D" uid="uid://ctu2sj31i30cl" path="res://Textures/Background/Nebula/back.png" id="1_mciwk"]
+[ext_resource type="Texture2D" uid="uid://bsag105rw7cqb" path="res://Textures/Background/Nebula/front.png" id="2_nw3a4"]
+[ext_resource type="Texture2D" uid="uid://cwm7ecyu1cuur" path="res://Textures/Background/Nebula/props.png" id="3_8xhsq"]
+[ext_resource type="Texture2D" uid="uid://c3rhghx2a1oel" path="res://Textures/Background/Nebula/Props/props-1.png" id="4_jqvq7"]
+
+[node name="NebulaBackground" type="Node2D" unique_id=1948951891]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=920252285]
+
+[node name="BackgroundLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=364129699]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(270, 160)
+
+[node name="Background" type="Sprite2D" parent="ParallaxBackground/BackgroundLayer" unique_id=522148759]
+texture_filter = 1
+texture = ExtResource("1_mciwk")
+centered = false
+
+[node name="NebulaLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1186226756]
+texture_filter = 1
+motion_scale = Vector2(0.4, 0.4)
+motion_mirroring = Vector2(270, 160)
+
+[node name="Nebula" type="Sprite2D" parent="ParallaxBackground/NebulaLayer" unique_id=922582346]
+texture = ExtResource("2_nw3a4")
+centered = false
+
+[node name="LargeDebrisLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1156437230]
+texture_filter = 1
+motion_mirroring = Vector2(270, 160)
+
+[node name="LargeDebris" type="Sprite2D" parent="ParallaxBackground/LargeDebrisLayer" unique_id=1155254995]
+texture = ExtResource("3_8xhsq")
+centered = false
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1643140214]
+autoscroll = Vector2(50, 50)
+follow_viewport = false
+ignore_camera_scroll = true
+
+[node name="DebrisSatilite" type="Sprite2D" parent="Parallax2D" unique_id=1825402709]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_jqvq7")
+centered = false
