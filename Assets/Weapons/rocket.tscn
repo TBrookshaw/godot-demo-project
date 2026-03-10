@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://bfq2amh1myohl"]
+
+[ext_resource type="Texture2D" uid="uid://cfy7b61ogel13" path="res://Textures/Effects/Nairan - Rocket.png" id="1_fj03e"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_80cqr"]
+atlas = ExtResource("1_fj03e")
+region = Rect2(0, 0, 9, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jk8je"]
+atlas = ExtResource("1_fj03e")
+region = Rect2(9, 0, 9, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3nbu7"]
+atlas = ExtResource("1_fj03e")
+region = Rect2(18, 0, 9, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5cc0n"]
+atlas = ExtResource("1_fj03e")
+region = Rect2(27, 0, 9, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0hhlc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_80cqr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jk8je")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3nbu7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5cc0n")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_whl27"]
+size = Vector2(6, 10)
+
+[node name="rocket" type="Area2D" unique_id=1202936954]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1747091331]
+sprite_frames = SubResource("SpriteFrames_0hhlc")
+frame_progress = 0.99513125
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=307054723]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_whl27")

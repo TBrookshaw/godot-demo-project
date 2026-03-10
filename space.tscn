@@ -1,40 +1,12 @@
 [gd_scene format=3 uid="uid://yscgk5xv04kq"]
 
-[ext_resource type="Script" uid="uid://bbxp6yrolmhgf" path="res://targeting_area.gd" id="3_4fhbr"]
-[ext_resource type="PackedScene" uid="uid://frsh6267shhd" path="res://fighter_mob.tscn" id="3_b5fhv"]
-[ext_resource type="Texture2D" uid="uid://cfummaqonpjd7" path="res://Textures/Ships/basicShip4.png" id="4_30ftg"]
-[ext_resource type="Script" uid="uid://mvp4mu3hud4j" path="res://Script/Player.gd" id="4_nmjuy"]
-[ext_resource type="PackedScene" uid="uid://bemiwb54atw3o" path="res://purple_nebula.tscn" id="5_ulv8f"]
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_1vxpe"]
-radius = 147.0
+[ext_resource type="PackedScene" uid="uid://cka16q3ulfj5u" path="res://Assets/Player/player.tscn" id="1_qtpbo"]
+[ext_resource type="PackedScene" uid="uid://frsh6267shhd" path="res://Assets/Mobs/fighter_mob.tscn" id="3_b5fhv"]
+[ext_resource type="PackedScene" uid="uid://bemiwb54atw3o" path="res://Assets/Backgrounds/purple_nebula.tscn" id="5_ulv8f"]
 
 [node name="Game" type="Node2D" unique_id=1683556679]
 
-[node name="Player" type="CharacterBody2D" parent="." unique_id=1930831065]
-position = Vector2(136, 81)
-script = ExtResource("4_nmjuy")
-metadata/_edit_group_ = true
-
-[node name="Camera2D" type="Camera2D" parent="Player" unique_id=590200014]
-zoom = Vector2(5, 5)
-
-[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=900520008]
-texture_filter = 1
-position = Vector2(-8, -8)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("4_30ftg")
-centered = false
-
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Player" unique_id=420473898]
-polygon = PackedVector2Array(5, 4, -5, 4, 0, -5)
-
-[node name="TargetingArea" type="Area2D" parent="Player" unique_id=769494988]
-monitorable = false
-script = ExtResource("3_4fhbr")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/TargetingArea" unique_id=1825249442]
-shape = SubResource("CircleShape2D_1vxpe")
+[node name="Player" parent="." unique_id=304765373 instance=ExtResource("1_qtpbo")]
 
 [node name="FighterMob" parent="." unique_id=1461449881 instance=ExtResource("3_b5fhv")]
 

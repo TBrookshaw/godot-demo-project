@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://b2fgb86t5i5wl"]
+
+[ext_resource type="Texture2D" uid="uid://de7sjhi2aeggr" path="res://Textures/Effects/Nairan - Torpedo.png" id="1_ch1v4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uxf5w"]
+atlas = ExtResource("1_ch1v4")
+region = Rect2(0, 0, 9, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7xtdt"]
+atlas = ExtResource("1_ch1v4")
+region = Rect2(9, 0, 9, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ongux"]
+atlas = ExtResource("1_ch1v4")
+region = Rect2(18, 0, 9, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_obqh4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uxf5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7xtdt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ongux")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gs7b2"]
+size = Vector2(8, 17)
+
+[node name="torpedo" type="Area2D" unique_id=1676517650]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=773300898]
+sprite_frames = SubResource("SpriteFrames_obqh4")
+frame_progress = 0.81900615
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2082261042]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_gs7b2")

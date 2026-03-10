@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cka16q3ulfj5u"]
+
+[ext_resource type="Script" uid="uid://mvp4mu3hud4j" path="res://Script/Player.gd" id="1_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://cfummaqonpjd7" path="res://Textures/Ships/basicShip4.png" id="2_hqtel"]
+[ext_resource type="Script" uid="uid://bbxp6yrolmhgf" path="res://Script/targeting_area.gd" id="3_sweqy"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1vxpe"]
+radius = 147.0
+
+[node name="Player" type="CharacterBody2D" unique_id=304765373]
+script = ExtResource("1_i3pqv")
+metadata/_edit_group_ = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1269903068]
+zoom = Vector2(5, 5)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1648028419]
+texture_filter = 1
+position = Vector2(-8, -8)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_hqtel")
+centered = false
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=798736201]
+polygon = PackedVector2Array(5, 4, -5, 4, 0, -5)
+
+[node name="TargetingArea" type="Area2D" parent="." unique_id=532240781]
+monitorable = false
+script = ExtResource("3_sweqy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TargetingArea" unique_id=1922044166]
+shape = SubResource("CircleShape2D_1vxpe")
